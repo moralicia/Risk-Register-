@@ -80,6 +80,10 @@ IMPACT_ROWS = [
     ("Non Keuangan", "Aplikasi dan infrastruktur IT",
      ["Tidak berfungsi selama 1 jam", "Tidak berfungsi selama 3 jam", "Tidak berfungsi selama 1 hari",
       "Tidak berfungsi selama 2 hari", "Tidak berfungsi selama 3 hari"], False),
+    ("Non Keuangan", "Gangguan Operasional", 
+     ["Tidak memengaruhi waktu operasi dan target produksi", "Terlambat/berkurang <3% dari rata-rata waktu operasi dan target produksi", 
+      "Terlambat/berkurang <3% s/d 6% dari rata-rata waktu operasi dan target produksi", "Terlambat/berkurang <6% s/d 10% dari rata-rata waktu operasi dan target produksi",
+      "Terlambat/berkurang >10% dari rata-rata waktu operasi dan target produksi"], False),
     # Baris berikutnya di tabel asli terpotong pada screenshot. Tambahkan di sini dengan pola yang sama.
 ]
 
