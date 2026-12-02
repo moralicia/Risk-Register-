@@ -28,9 +28,9 @@ LIKELIHOOD_ROWS = [
       "20% < P ≤ 30% dari total kejadian", "30% < P ≤ 40% dari total kejadian",
       "P > 40% dari total kejadian"], False),
     ("Insidentil",
-     ["Kemungkinan Terjadi 1 kali dalam 5 tahun", "Kemungkinan Terjadi 2 s/d 5 kali dalam 5 tahun",
-      "Kemungkinan Terjadi 6 s/d 10 kali dalam 5 tahun", "Kemungkinan Terjadi 11 s/d 20 kali dalam 5 tahun",
-      "Kemungkinan Terjadi lebih dari 20 kali dalam 5 tahun"], False),
+     ["Kemungkinan terjadi 1 kali dalam 5 tahun", "Kemungkinan terjadi 2 s/d 5 kali dalam 5 tahun",
+      "Kemungkinan terjadi 6 s/d 10 kali dalam 5 tahun", "Kemungkinan terjadi 11 s/d 20 kali dalam 5 tahun",
+      "Kemungkinan terjadi lebih dari 20 kali dalam 5 tahun"], False),
 ]
 
 # ---------------------------------------------------------------------------
